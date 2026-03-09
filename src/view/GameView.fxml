@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.shape.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.GameController">
+
+    <top>
+        <HBox spacing="20" alignment="CENTER">
+            <Label fx:id="scoreLabel" text="Score: 0"/>
+            <Label fx:id="statusLabel" text="Game running"/>
+        </HBox>
+    </top>
+
+    <center>
+        <Pane fx:id="gamePane" prefWidth="800" prefHeight="600">
+
+            <Circle fx:id="ball"
+                    radius="30"
+                    fill="red"/>
+
+        </Pane>
+    </center>
+
+</BorderPane>
